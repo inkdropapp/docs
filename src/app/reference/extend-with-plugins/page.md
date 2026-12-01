@@ -71,6 +71,15 @@ To switch themes, open the **Themes** tab in the Preferences window and pick one
 
 You can also enable **Automatically toggle between the default light and dark themes based on the system preferences** to follow your operating system's appearance.
 
+### Find more themes
+
+The **More Themes** section on the same tab shows the themes from the plugin registry, each with a preview of its colors.
+
+![More Themes in Preferences](/images/extend-inkdrop-with-more_themes.png)
+
+- Select **Popular** or **Recently updated** to sort them, or type in the search field.
+- Click **Apply** to install a theme and use it.
+
 ## Command line (ipm - Inkdrop Plugin Manager)
 
 You can also manage plugins and themes from the command line with **ipm**, the Inkdrop Plugin Manager.

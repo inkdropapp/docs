@@ -36,6 +36,29 @@ To create a sub notebook:
 
 To create a new note, you can either click the {% icon name="pencil-write" /%} icon on the right top of the note list or use the {% kbd %}Command+N{% /kbd %} / {% kbd %}Ctrl+N{% /kbd %} shortcut.
 
+## Start a notebook from a template
+
+The **New Notebook** dialog has a **Start from** list.
+Select **Empty notebook**, or a starter template that creates a notebook with sub-notebooks, a few tags and placeholder notes to fill in.
+
+![New Notebook dialog with starter templates](/images/organize-notebooks_starter-templates.png)
+
+| Starter template        | What it creates                                                                                              |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------ |
+| **Knowledge base**      | Learning, Research, Troubleshooting, Tools and Architecture                                                  |
+| **Product development** | Features, Bugs, Performance, Experiments, Refactoring, Testing, Chores, Release Notes and Decisions          |
+| **Side projects**       | One notebook per project, plus a place for ideas                                                             |
+| **Website**             | A plan for a website to build with your AI agent, with an outline, a design note and a spec for each page    |
+| **Daily Journal**       | A short daily report                                                                                         |
+| **Reading**             | Book summaries and web articles                                                                              |
+| **Publishing**          | Blog posts and videos, from idea to published                                                                |
+
+{% video src="https://site-cdn.inkdrop.app/release-notes/v6.4.0-starter_templates.mp4" /%}
+
+If you open the dialog on a notebook, the template is created inside it.
+
+The placeholder notes come from the built-in [note templates](/reference/note-templates#built-in-templates).
+
 ## Configure the default notebook
 
 When creating a new note in the **All Notes** section, it will be created in the default notebook.
@@ -57,6 +80,17 @@ When a notebook is expanded, the note list shows the notebook's direct notes. Th
 When a notebook is collapsed, the note list shows direct notes from the collapsed notebook and all of its sub-notebooks.
 
 ![Collapsed notebook](/images/organize-notebooks_notebook_collapsed.png)
+
+## See which notebook a note is in
+
+When the note list mixes notes from several notebooks, each note shows its notebook's icon and path above the title.
+This applies to **All Notes**, tags, statuses, search results and workspaces.
+
+![Notebook label in the note list](/images/organize-notebooks_notebook-label.png)
+
+- Click the path to open that notebook.
+- Inside a workspace, the path is relative to the workspace.
+- A long path is shortened from the start, such as `…/Sub/Notebook`.
 
 ## View notebook-specific statuses and tags
 

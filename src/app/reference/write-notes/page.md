@@ -91,6 +91,42 @@ To tag a note:
 
 If it's a new tag, Inkdrop automatically adds it to the **{% icon name="tags-double" / %} Tags** list. You can find the list in the sidebar.
 
+## Link to another note
+
+To insert a link to a note, type `[[` in the editor. A note picker opens: type to search notes by title, then select a note to insert a link to it. The picker previews the content of the selected note.
+
+![The note picker for inserting a note link](/images/write-notes_note-link-picker.png)
+
+You can also right-click a note in the note list and select **Copy Note Link**, then paste the link into your note.
+
+The link looks like this: `[Note title](inkdrop://note/xxxxxxxx)`.
+
+### Link to a line or a section
+
+A note link can point to a place inside a note, so you can hand a reader or an AI agent the exact lines you mean:
+
+| Link                            | Points to        |
+| ------------------------------- | ---------------- |
+| `inkdrop://note/<ID>#L5`        | A line           |
+| `inkdrop://note/<ID>#L5-L8`     | A range of lines |
+| `inkdrop://note/<ID>#<heading>` | A section        |
+
+Opening such a link selects the lines and scrolls to them, in the editor, the preview and the side-by-side view.
+If the heading no longer exists, the note opens where you left it.
+
+To copy one:
+
+- In the editor, right-click a line number and select **Copy Note Link to Line** or **Copy Note Link to Section**.
+- In the preview, right-click a heading and select **Copy Note Link to Section**.
+
+![Copy Note Link to Section](/images/write-notes_copy-note-link-to-section.png)
+
+To link to a range of lines, select them first: click a line number to select that line, then Shift-click or drag to extend the selection.
+
+In the preview, a note link with an anchor shows it after the note title, such as "Title (L34)", "Title (L34-L40)" or "Title (#setup)".
+
+Links within the same note, such as `[Setup](#setup)` or `[Line 5](#L5)`, jump to that place in every view mode.
+
 ## Live preview
 
 Inkdrop lets you preview notes to see what they eventually look like.
