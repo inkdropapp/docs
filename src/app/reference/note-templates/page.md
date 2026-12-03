@@ -41,13 +41,19 @@ The template's content fills in the note in place. Any tags or [status](/referen
 
 Inkdrop comes with templates for a range of everyday tech tasks, grouped by category:
 
-| Category          | Examples                                                                                     |
-| ----------------- | -------------------------------------------------------------------------------------------- |
-| **Brainstorming** | Feasibility spike, Options comparison                                                        |
-| **Debugging**     | Bug fix, Crash bug, Race condition bug, Security bug, and more                               |
-| **Learning**      | Codebase exploration, Concept deep dive, Reading summary, Tool hands-on                      |
-| **Planning**      | Feature planning, Implementation plan, Refactoring plan, Release plan, Architectural changes |
-| **Productivity**  | Daily Report                                                                                 |
+| Category            | Examples                                                                                                                |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| **Brainstorming**   | Feasibility spike, Idea, Options comparison                                                                             |
+| **Debugging**       | Bug fix, Crash bug, Race condition bug, Security bug, Troubleshooting log, and more                                     |
+| **Documentation**   | Architecture decision record (ADR), Server architecture                                                                 |
+| **Learning**        | Codebase exploration, Concept deep dive, Reading summary, Tool hands-on                                                 |
+| **Planning**        | Feature planning, Implementation plan, Project brief, Refactoring plan, Release plan, Test plan, Architectural changes  |
+| **Productivity**    | Chore, Daily Report, Meeting notes                                                                                      |
+| **Publishing**      | Audience analysis, Blog post, Video plan                                                                                |
+| **Web development** | Page spec, Website design, Website outline                                                                              |
+
+The templates include instructions and examples for AI agents, so you can ask an [AI agent](/reference/mcp-server) to fill one out.
+The [starter templates for notebooks](/reference/organize-notebooks#start-a-notebook-from-a-template) use them for their placeholder notes.
 
 You can't overwrite a built-in template, but you can build on one — edit it directly, and Inkdrop saves your changes as a new custom template (see below).
 

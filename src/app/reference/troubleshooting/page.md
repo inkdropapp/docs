@@ -110,6 +110,14 @@ This error is due to [the Mac transition to Apple silicon](https://www.apple.com
 If the app doesn't launch on your Mac, you've downloaded an Apple silicon version of the app, which doesn't work on Intel-based Macs.
 Also, if you've downloaded an Intel version of the app on an Apple silicon-based Mac (like M1 MacBook Air), the performance will be restricted due to the translation technology called Rosetta 2.
 
+### The AppImage exits with `dlopen(): error loading libfuse.so.2` on Linux
+
+The AppImage of version 6.3.1 and earlier needs FUSE 2, and your distribution doesn't have it installed. Later versions don't need FUSE 2, so update to the latest version, or do one of the following:
+
+- Install FUSE 2: `fuse2` on Arch, `libfuse2t64` on Ubuntu 24.04 or later, `libfuse2` on Debian and older Ubuntu.
+- Run it without FUSE: `APPIMAGE_EXTRACT_AND_RUN=1 ./inkdrop-x.y.z-x86_64-linux.AppImage`
+- Use the [zip archive](/start-guide#zip-archive) instead.
+
 ### Enable logging
 
 To investigate what's happening, please try running the app from terminal with `--enable-logging` parameter.
