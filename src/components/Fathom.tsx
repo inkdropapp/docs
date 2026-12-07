@@ -18,8 +18,9 @@ function TrackPageView() {
   useEffect(() => {
     if (!pathname) return
 
+    const query = searchParams.toString()
     trackPageview({
-      url: pathname + searchParams.toString(),
+      url: query ? `${pathname}?${query}` : pathname,
       referrer: document.referrer,
     })
   }, [pathname, searchParams])
