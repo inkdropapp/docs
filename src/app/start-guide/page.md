@@ -140,16 +140,6 @@ chmod +x inkdrop-x.y.z-x86_64-linux.AppImage
 ./inkdrop-x.y.z-x86_64-linux.AppImage
 ```
 
-{% callout type="warning" title="Version 6.3.1 and earlier need FUSE 2" %}
-If the AppImage exits with `dlopen(): error loading libfuse.so.2`, your distribution doesn't have FUSE 2 installed. Do one of the following:
-
-- Install FUSE 2: `fuse2` on Arch, `libfuse2t64` on Ubuntu 24.04 or later, `libfuse2` on Debian and older Ubuntu.
-- Run it without FUSE: `APPIMAGE_EXTRACT_AND_RUN=1 ./inkdrop-x.y.z-x86_64-linux.AppImage`
-- Use the [zip archive](#zip-archive) instead.
-
-Later versions don't need FUSE 2.
-{% /callout %}
-
 The AppImage doesn't add Inkdrop to your app launcher. See [Add Inkdrop to your app launcher](#add-inkdrop-to-your-app-launcher).
 
 #### Flatpak
@@ -260,6 +250,31 @@ Once you've installed Inkdrop, sign in to your account. To do that:
 1. Open the app. You'll see a login screen.
 2. Enter your email address and password, and select **Log in**.
 3. If you've enabled [two-factor authentication](/security#two-factor-authentication), enter the 6-digit code from your authenticator app and select **Verify**.
+
+## Set up the app
+
+A new account gets a short setup wizard on the first launch.
+
+![Setup wizard](/images/quick-start-guide_setup-wizard.png)
+
+It lets you:
+
+1. Pick a theme.
+2. Pick [starter templates](/reference/organize-notebooks#start-a-notebook-from-a-template) for your first notebooks.
+3. Turn on the [MCP server](/reference/mcp-server) for your AI agents.
+
+After the wizard, there are two more ways to learn the app:
+
+- **Quick tour**: A short tour of the main window points out where to create notes and notebooks, set a status, add tags and switch view modes.
+- **Get started guide**: The top of the sidebar shows a few goals to try, such as creating a note from a template and running a slash command. Click a goal to open the guide. To hide it, right-click it and select **Remove from Sidebar**.
+
+You can come back to them at any time from the **Help** menu:
+
+| Menu                                     | What it does                                     |
+| ---------------------------------------- | ------------------------------------------------ |
+| **Help > Run Setup Wizard**              | Runs the setup wizard again                      |
+| **Help > Take a Quick Tour**             | Starts the quick tour                            |
+| **Help > Open Getting Started Tutorial** | Brings the Get started guide back to the sidebar |
 
 ---
 

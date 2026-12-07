@@ -74,6 +74,47 @@ Agents without a CLI need the server added to their MCP configuration file:
 }
 ```
 
+## See what your agents are doing
+
+AI agents work fast, and it's easy to lose track of what they've read and changed.
+While an agent works on your notes through the MCP server, Inkdrop shows it in the main window.
+
+{% video src="https://site-cdn.inkdrop.app/release-notes/v6.4.0-agent_activity.mp4" /%}
+
+### Agent activity
+
+The bottom of the sidebar shows how many agents are connected, such as "2 agents connected", with the icon of each client.
+
+![Agent activity at the bottom of the sidebar](/images/mcp-server_agent-activity-panel.webp)
+
+- Click the chevron to expand the list of sessions. Each session lists the notes it read, wrote or deleted, with how long ago.
+- Click a note in the list to open it.
+- Drag the list to resize it. Inkdrop remembers its size.
+
+### Live highlights in the note list
+
+A note's row flashes when an agent reads it (teal) or writes it (amber).
+
+![A note being read by an agent](/images/mcp-server_agent-activity-read.png)
+
+![A note being written by an agent](/images/mcp-server_agent-activity-write.png)
+
+### Unread notes
+
+A note that an agent creates or updates gets an amber dot in the note list, so you can tell what to review.
+The dot goes away when you open the note, and it syncs across your computers.
+
+### Hide the agent activity
+
+Turn off **Show Agent Activity** in **Preferences > Integrations**. The unread dots stay.
+
+### Requirements
+
+Agent activity needs Inkdrop v6.4.0 or later and the latest version of the MCP server:
+
+- If your configuration runs `@inkdropapp/mcp-server@latest`, as in the examples above, restart your AI client.
+- If it runs `@inkdropapp/mcp-server` without `@latest`, change it to `@inkdropapp/mcp-server@latest`, then restart the client.
+
 ## Tools
 
 The MCP server lets an agent search, read, create and update your notes, notebooks and tags.
