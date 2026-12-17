@@ -15,8 +15,11 @@ It gets hard once agents write a lot: plans, research and decision records pile 
 
 Inkdrop gives that context a **home**.
 Agents read and write your notes through the [MCP server](/reference/mcp-server).
-Each note has a status, tags and task progress that agents update as they work, so you can see where every task stands.
 Plans render with diagrams, math and highlighted code, which makes them quick to review.
+
+A note also carries what is hard to keep in a plain file: a status that agents update as they work, and an unread mark when an agent has changed it.
+You can see at a glance where every task stands and what to review next, and these sync across your devices along with the text.
+
 Everything syncs end-to-end encrypted to your phone, so you can read a plan and answer your agent's questions away from your desk.
 See [Note-driven agentic coding](/start-guide/note-driven-agentic-coding) for how it fits together.
 
@@ -29,11 +32,14 @@ Mobile app is also available for iOS 17.5+ and Android 14.0+. See [Inkdrop for m
 
 ## Can I sync my data with DropBox, GoogleDrive, etc?
 
-No. You can only sync your data with a server compatible with CouchDB.
-Read the [documentation](/reference/note-synchronization#how-to-set-up-your-own-sync-server) to learn how to set up your own sync server.
+No. Inkdrop provides the database for your notes instead, so there is nothing to choose or set up: log in on each device, and your notes are there.
 
-We’re delivering stable smooth experience to our users.
-That’s why we don’t want to defocus on support of different platforms.
+With a file syncing service, the hard parts are left to you: trying one option after another, setting it up on every device, and sorting out conflicted copies.
+Inkdrop takes that work off your hands.
+It merges the edits you make to a note on different devices, and keeps a backup copy only when both changed the same lines.
+
+If you would rather run the database yourself, you can sync with any server compatible with CouchDB.
+The [documentation](/reference/note-synchronization#how-to-set-up-your-own-sync-server) shows how to set one up.
 
 ## I don’t trust anyone with my note. Can I run Inkdrop server myself?
 
@@ -116,6 +122,16 @@ No. Inkdrop only supports attaching images.
 Please upload files to a cloud storage service and paste the URLs of them to the note.
 
 ## Billing
+
+### Is there a free plan?
+
+No, and that is a deliberate choice.
+Inkdrop is built and supported by a single independent developer.
+A free plan would bring far more support work than one person can handle, and everyone would get less help.
+Without one, there is time to support each customer properly.
+
+Inkdrop also takes no VC money: subscriptions are the only thing funding it.
+That's what keeps its development sustainable, and keeps it from suddenly disappearing.
 
 ### How do I cancel my plan?
 
