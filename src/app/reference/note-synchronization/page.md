@@ -21,7 +21,7 @@ There are three sync options:
 ## How to Set Up Your Own Sync Server
 
 Inkdrop lets you store your notes in your own database compatible with [CouchDB](http://couchdb.apache.org/) API instead of Inkdrop's own service.
-CouchDB is just another open-source NoSQL database so you can deploy it on your environment for free. See CouchDB's [installation guide](http://docs.couchdb.org/en/1.6.1/install/index.html) for more informations.
+CouchDB is just another open-source NoSQL database so you can deploy it on your environment for free. See CouchDB's [installation guide](https://docs.couchdb.org/en/stable/install/index.html) for more informations.
 Using DBaaS instead of operating database by yourself is good choice. For instance, [Cloudant](https://cloudant.com/) is one of fully-managed DBaaS providers.
 
 {% callout type="warning" %}
