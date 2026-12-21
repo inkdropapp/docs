@@ -50,6 +50,16 @@ codex mcp add inkdrop \
   -- npx -y @inkdropapp/mcp-server@latest
 ```
 
+### Antigravity CLI
+
+```sh
+agy mcp add \
+  --env INKDROP_LOCAL_SERVER_URL=http://localhost:19840 \
+  --env INKDROP_LOCAL_USERNAME=your-local-server-username \
+  --env INKDROP_LOCAL_PASSWORD=your-local-server-password \
+  inkdrop -- npx -y @inkdropapp/mcp-server@latest
+```
+
 ### Other agents
 
 Agents without a CLI need the server added to their MCP configuration file:
