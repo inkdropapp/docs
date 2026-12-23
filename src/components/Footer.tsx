@@ -22,6 +22,7 @@ export const Footer = () => {
         <FooterLink href="https://www.inkdrop.app/">&copy; {year} Inkdrop</FooterLink>
         <FooterLink href="https://x.com/inkdrop_app">&#x1D54F;</FooterLink>
         <FooterLink href="https://forum.inkdrop.app/">User Forum</FooterLink>
+        <FooterLink href="/start-guide/join-discord-server">Discord</FooterLink>
         <FooterLink href="https://www.inkdrop.app/pricing">Pricing</FooterLink>
         <FooterLink href="https://my.inkdrop.app/plugins">Plugins</FooterLink>
         <FooterLink href="/faq">FAQ</FooterLink>
